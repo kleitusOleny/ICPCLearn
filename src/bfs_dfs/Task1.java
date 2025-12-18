@@ -30,7 +30,7 @@ package bfs_dfs;//package Graph;
 //        }
 //    }
 //
-//    public static void main(String[] args) throws IOException {
+//    public static void Main(String[] args) throws IOException {
 //        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
 //        StringTokenizer st = new StringTokenizer(br.readLine());
 //        n = Integer.parseInt(st.nextToken());

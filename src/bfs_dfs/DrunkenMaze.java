@@ -9,8 +9,8 @@ public class DrunkenMaze {
     static int m, n;
     static int[][][][] d = new int[n + 5][m + 5][7][7];
     static char[][] maze;
-    static int dx[] = {0, 0, 1, -1};
-    static int dy[] = {1, -1, 0, 0};
+    static int[] dx = {0, 0, 1, -1};
+    static int[] dy = {1, -1, 0, 0};
     
     static void BFS(Path start, Path end) {
         Queue<Path> q = new LinkedList<>();
